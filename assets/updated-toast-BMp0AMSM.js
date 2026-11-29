@@ -1,0 +1,1 @@
+import{Li as e,it as t}from"./s-BJvo_DM7.js";import{x as n}from"./s-6QlW3ma1.js";import{Kt as r,Nt as i}from"./core-ClNA2vke.js";var a=!1;function o(o,s,c){if(!n(`1.14.0`,o)||(e({lastSeenVersion:t}),a))return;a=!0;let l=r(s).t;i({text:l(`update.updated`,{version:t}),action:{label:l(`update.whatsNew`),run:c},durationMs:6e3})}export{o as noteVersion};
