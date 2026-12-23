@@ -1,0 +1,1 @@
+import{t as e}from"./s-D7tkimH.js";import{ia as t}from"./s-CnRhVTm.js";async function n(n,r,i){await e()?i():await t(n,r)}export{n as loadDemoOrAsk};

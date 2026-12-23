@@ -1,0 +1,1 @@
+import{b as e}from"./s-BrS-DG7.js";import{Po as t,o as n}from"./s-CnRhVTm.js";var r=t();function i({active:t}){return(0,r.jsx)(n,{item:{key:`sync`,icon:e},active:t})}export{i as SyncNavItem};
